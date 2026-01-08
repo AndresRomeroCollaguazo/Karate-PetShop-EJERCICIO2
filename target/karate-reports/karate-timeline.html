@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"TestPet[1.1:23]","start":1767828942608,"end":1767828944805,"title":"TestPet[1.1:23] 18:35:42.608-18:35:44.805 Crear una nueva mascota con datos externos"},{"id":2,"group":1,"content":"TestPet[1.2:23]","start":1767828944827,"end":1767828945079,"title":"TestPet[1.2:23] 18:35:44.827-18:35:45.079 Crear una nueva mascota con datos externos"},{"id":3,"group":1,"content":"TestPet[2.1:35]","start":1767828945091,"end":1767828945346,"title":"TestPet[2.1:35] 18:35:45.091-18:35:45.346 Obtener informacion de una mascota existente"},{"id":4,"group":1,"content":"TestPet[3:37]","start":1767828945359,"end":1767828945609,"title":"TestPet[3:37] 18:35:45.359-18:35:45.609 Modificar datos de una mascota"},{"id":5,"group":1,"content":"TestPet[4:57]","start":1767828945620,"end":1767828945880,"title":"TestPet[4:57] 18:35:45.620-18:35:45.880 Obtener mascota con estatus \"sold\""}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

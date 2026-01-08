@@ -1,0 +1,20 @@
+Se realizaron pruebas a los servicios de la PetStore para verificar el ciclo completo de una mascota: registro, consulta, actualización y búsqueda por estado. En todos los casos, los resultados fueron consistentes con lo esperado, lo que indica que los servicios evaluados funcionan correctamente para las operaciones básicas.
+
+Resultados por caso: 
+Añadir una mascota
+Se logró registrar la mascota y el sistema devolvió la información esperada, confirmando el alta.
+
+Consultar la mascota por ID
+La mascota registrada pudo ser encontrada mediante su identificador, confirmando que la consulta es correcta.
+
+Actualizar nombre y estatus a “sold”
+La información de la mascota se actualizó y los cambios se reflejaron correctamente.
+
+Consultar por estatus
+La búsqueda por estatus devolvió mascotas con el estado solicitado, confirmando que el filtro funciona.
+
+Recomendaciones
+
+*Incluir pruebas con datos inválidos o IDs inexistentes para validar respuestas de error.
+*Evitar conflictos de datos usando identificadores únicos por ejecución.
+*Ampliar validaciones sobre otros campos relevantes para mayor confianza.
